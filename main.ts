@@ -1,5 +1,5 @@
-// Pump.fun 6H paper sprint bot (Dec 21): only fresh launches where the
-// creator staked real SOL and at least one outsider followed quickly.
+// Pump.fun 6H paper sprint bot, Dec 21 round: fresh launches where the
+// creator staked real SOL and an outsider followed within slots.
 // Profits come off on a ladder; creator dumps and deep drawdowns cut
 // the position at once. Paper money, deterministic, no clock.
 import {
